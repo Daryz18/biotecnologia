@@ -22,7 +22,9 @@ Biotecnología industrial (blanca): diseño y gestión de procesos biotecnológi
 
 Biotecnología medioambiental (gris): recoge las aplicaciones de la biotecnología centradas en la protección del medioambiente. 
 
-![colors biotec](https://cedie.conicet.gov.ar/wp-content/uploads/sites/21/2022/10/Centola.png)
+<img width="886" height="661" alt="image" src="https://github.com/user-attachments/assets/e5b80c69-ec1c-4ed0-9e41-21222c29cc4c" />
+
+
 
 ## Ventajas y desventajas de la biotecnología
 
@@ -46,3 +48,4 @@ Los beneficios que aporta la biotecnología son tangibles, pero al tiempo existe
 
 + Disminución de la mano de obra y de los pequeños agricultores. El aumento en el rendimiento provoca que se necesiten menos trabajadores y el alto coste impide que los propietarios más pequeños pueden aprovecharse de las ventajas. 
 
+![image](https://github.com/user-attachments/assets/89eba891-ce33-464f-a375-8549f5280822)
